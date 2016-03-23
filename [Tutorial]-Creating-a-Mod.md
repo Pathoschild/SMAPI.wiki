@@ -7,7 +7,7 @@ DOWNLOAD THE API AND KNOW HOW TO USE VISUAL STUDIOS / C#. THIS TUTORIAL IS ONLY 
 * [Step 2](#step-2) Reference the API and Base Game (Along with XNA/xTile if needed)
 * [Step 3](#step-3) Have your main class set to 'public' and inherit from 'Mod', and implement Entry() and Events
 * [Step 4](#step-4) Creating a Manifest
-* [Step 5](#step-5) Cleanup **(OPTIONAL)**
+* [Step 5](#step-5-optional) Cleanup **(OPTIONAL)**
 * [Step 6](#step-6) Testing/Use
 
 #### STEP 1
