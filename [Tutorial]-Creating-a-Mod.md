@@ -12,7 +12,7 @@ DOWNLOAD THE API AND KNOW HOW TO USE VISUAL STUDIO / C#. THIS TUTORIAL IS ONLY F
 
 #### STEP 1
 
-1. Open Visual Studios. Please don't ask for help with this.
+1. Open Visual Studio. Please don't ask for help with this.
 2. Go to 'File' at the top-left, mouse over 'New', and click 'Project...'
 3. In the left pane, ensure that you are under the "Visual C#" template
 4. Select "Class Library" in the center pane.
