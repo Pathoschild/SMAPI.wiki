@@ -38,13 +38,14 @@ STEP 3
 1. Add "using StardewModdingAPI;" to the VERY TOP of your Class1.cs file (Class1.cs is just the default name of the class file, yours may vary)
 2. Set your class as 'public' and have it inherit from 'Mod'
 
+`
     public class Class1 : Mod
     {
     }
-
-
+`
 3. Implement the base override method, Entry()
 
+`
     public class Class1 : Mod
     {
         public override void Entry(params object[] objects)
@@ -52,10 +53,12 @@ STEP 3
             
         }
     }
+`
 
 4. Do whatever you need in the Entry() method, such as log that your mod initialized or subscribe to an event.
   - I will not go over how to subscribe to events. All events can be found in StardewModdingAPI.Events.*
 
+`
     public class Class1 : Mod
     {
         public override void Entry(params object[] objects)
@@ -69,6 +72,7 @@ STEP 3
             //This stuff will happen every update (60 times a second without lag)
         }
     }
+`
 
 5. ??????????
 6. Profit
