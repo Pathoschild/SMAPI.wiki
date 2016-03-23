@@ -73,6 +73,7 @@ Some obvious questions and answers here may be:
   + The extension method returns a new instance of your config class that was created off of a JSON blob, so you must set your local config refernce equal to what the extension method generated.
 
 From here, the only remaining methods that should be used in a modding environment are as follows:
+
 1. ModConfig.ReloadConfig();
   + This will re-read the config off of the disk and return a **new instance** of your config class.
 
