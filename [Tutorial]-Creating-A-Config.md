@@ -60,13 +60,13 @@ After defining it's property, we must also instantiate it. The API provides a ve
     
 Some obvious questions and answers here may be:
 1 Why are we creating a new ExampleConfig()?
-+ We must create a new instance of the config so that it's pointer isn't **null**
+  + We must create a new instance of the config so that it's pointer isn't **null**
 2 Why are we calling InitializeConfig() ?
-+ This extension method uses internal calls in the API to load the JSON blob from your hard drive, merge its settings with a default-valued config, and then write any changes to the hard drive.
+  + This extension method uses internal calls in the API to load the JSON blob from your hard drive, merge its settings with a default-valued config, and then write any changes to the hard drive.
 3 Where did "BaseConfigPath" come from?
-+ "BaseConfigPath" is a built-in part of every mod that simply points to a config.json next to the mod's DLL.
+  + "BaseConfigPath" is a built-in part of every mod that simply points to a config.json next to the mod's DLL.
 4 Why are we setting ModConfig equal to the extension method?
-+ The extension method returns a new instance of your config class that was created off of a JSON blob, so you must set your local config refernce equal to what the extension method generated.
+  + The extension method returns a new instance of your config class that was created off of a JSON blob, so you must set your local config refernce equal to what the extension method generated.
 
 From here, the only remaining methods that should be used in a modding environment are as follows:
 1 ModConfig.ReloadConfig();
