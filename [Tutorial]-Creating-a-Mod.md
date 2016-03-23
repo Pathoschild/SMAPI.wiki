@@ -38,9 +38,9 @@ STEP 3
 1. Add "using StardewModdingAPI;" to the VERY TOP of your Class1.cs file (Class1.cs is just the default name of the class file, yours may vary)
 2. Set your class as 'public' and have it inherit from 'Mod'
 
-    public class Class1 : Mod
-    {
-    }
+`    public class Class1 : Mod`
+    `{`
+    `}`
 
 3. Implement the base override method, Entry()
 
