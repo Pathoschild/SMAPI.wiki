@@ -59,19 +59,19 @@ After defining it's property, we must also instantiate it. The API provides a ve
     }
     
 Some obvious questions and answers here may be:
-- Why are we creating a new ExampleConfig()?
+1 Why are we creating a new ExampleConfig()?
 + We must create a new instance of the config so that it's pointer isn't **null**
-- Why are we calling InitializeConfig() ?
+2 Why are we calling InitializeConfig() ?
 + This extension method uses internal calls in the API to load the JSON blob from your hard drive, merge its settings with a default-valued config, and then write any changes to the hard drive.
-- Where did "BaseConfigPath" come from?
+3 Where did "BaseConfigPath" come from?
 + "BaseConfigPath" is a built-in part of every mod that simply points to a config.json next to the mod's DLL.
-- Why are we setting ModConfig equal to the extension method?
+4 Why are we setting ModConfig equal to the extension method?
 + The extension method returns a new instance of your config class that was created off of a JSON blob, so you must set your local config refernce equal to what the extension method generated.
 
 From here, the only remaining methods that should be used in a modding environment are as follows:
-- ModConfig.ReloadConfig();
+1 ModConfig.ReloadConfig();
 + This will re-read the config off of the disk and return a **new instance** of your config class.
-- ModConfig.WriteConfig();
+2 ModConfig.WriteConfig();
 + This will re-write the data within your config to the disk.
 
 To call a property in your config, simply use something along the lines of "ModConfig.SomeBoolean" <= This will return the current bool value that is in the config.
