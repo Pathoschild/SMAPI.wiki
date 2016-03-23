@@ -41,6 +41,7 @@ STEP 3
     public class Class1 : Mod
     {
     }
+
 3. Implement the base override method, Entry()
 
     public class Class1 : Mod
@@ -50,6 +51,7 @@ STEP 3
             
         }
     }
+
 4. Do whatever you need in the Entry() method, such as log that your mod initialized or subscribe to an event.
   - I will not go over how to subscribe to events. All events can be found in StardewModdingAPI.Events.*
 
@@ -66,6 +68,7 @@ STEP 3
             //This stuff will happen every update (60 times a second without lag)
         }
     }
+
 5. ??????????
 6. Profit
 
@@ -92,6 +95,7 @@ STEP 4:
       "PerSaveConfigs": false,
       "EntryDll": ""
     }
+
 5. Fill in the fields in the blob as needed. 
   - If you **completely** remove the line that says "UniqueID", the API will generate a random one for you when it loads your mod. It is advised to keep the same ID once you obtain/set one.
   - Fields like "Name" should be set equal to a string value, such as "Example Mod" ("Name": "Example Mod",)
