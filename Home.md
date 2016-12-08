@@ -1,2 +1,1 @@
-Welcome to the SMAPI wiki!
-There's almost nothing here, enjoy!
+See [canimod.com](http://canimod.com) for the latest documentation.
