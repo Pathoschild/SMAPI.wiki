@@ -1,1 +1,1 @@
-See [canimod.com/guides/creating-a-smapi-mod](http://canimod.com/guides/creating-a-smapi-mod) for the latest documentation.
+See [the Wiki](http://stardewvalleywiki.com/Modding:Creating_a_SMAPI_mod) for the latest documentation.
